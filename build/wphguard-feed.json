@@ -1,0 +1,10 @@
+{
+  "schema_version": 1,
+  "feed_version": 2026122401,
+  "released_at": "2026-12-24T10:58:30Z",
+  "expires_at": "2027-06-22T10:58:31Z",
+  "rules_url": "https://raw.githubusercontent.com/SagorWeb/wphppro/main/build/wphguard-rules.json.zst",
+  "rules_sha256": "e804617fb199877d087c7048cce800bffa41820f9860a984a78f16407a3e40ec",
+  "rule_count": 26,
+  "signature": "b254920fbd7735723ff3486dc2025bef33f7f2cd09cbdaf376bf1584c9420694eebc3d797665f1adf275fcd8931ed430dc39be6b725aa2ef191ed083d0332701"
+}
