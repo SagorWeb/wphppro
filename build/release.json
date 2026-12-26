@@ -1,18 +1,18 @@
 {
   "version": "v1.0.0",
-  "build_number": 1009,
-  "released_at": "2026-12-26T07:52:30Z",
+  "build_number": 1010,
+  "released_at": "2026-12-26T11:16:52Z",
   "min_panel_version": "v1.0.0",
   "changelog": "https://github.com/SagorWeb/wphppro/releases/tag/v1.0.0",
   "mandatory": false,
   "download": {
     "linux_amd64": {
       "url": "https://raw.githubusercontent.com/SagorWeb/wphppro/main/build/wphpanel-linux-amd64.tar.gz",
-      "sha256": "27b39495c3a12f92e0b214b5bec78bd8a64d4f12f733e6f9c72381759c4dce28"
+      "sha256": "0c543360dbd009995e8a458cb1550cdc0c8484925400f8a3cf1af09cfae1ea01"
     },
     "installer_linux_amd64": {
       "url": "https://raw.githubusercontent.com/SagorWeb/wphppro/main/build/wphpanel-installer-linux-amd64.tar.gz",
-      "sha256": "0f34ee2183df4b5f7f183eab2c34181325db564f946d42349c782713f57cccd0"
+      "sha256": "2ff4f5c42c7783a3d8f683d1febe34c44a4cee27a947dd552caa834a0808f757"
     },
     "wphguard_linux_amd64": {
       "url": "https://raw.githubusercontent.com/SagorWeb/wphppro/main/build/wphguard-linux-amd64.tar.gz",
@@ -24,10 +24,10 @@
     }
   },
   "sha256": {
-    "wphpanel-linux-amd64.tar.gz": "27b39495c3a12f92e0b214b5bec78bd8a64d4f12f733e6f9c72381759c4dce28",
-    "wphpanel-installer-linux-amd64.tar.gz": "0f34ee2183df4b5f7f183eab2c34181325db564f946d42349c782713f57cccd0",
+    "wphpanel-linux-amd64.tar.gz": "0c543360dbd009995e8a458cb1550cdc0c8484925400f8a3cf1af09cfae1ea01",
+    "wphpanel-installer-linux-amd64.tar.gz": "2ff4f5c42c7783a3d8f683d1febe34c44a4cee27a947dd552caa834a0808f757",
     "wphguard-linux-amd64.tar.gz": "fb8ee164f0448a3fcf1100cb83e338d246116e586eb08bfb2c570bd3da7d0df4"
   },
-  "signature": "29baa5ddc8e31b339df3b726f02eddebb46f74d21402db329ef30124d4833481966d801356d042e0206a31c805e905767af5caac2081094db3cdc7debd869103",
-  "signature_v2": "f099421c9aff796e10214c06781ef911519f6de4ee109b13fdbb9dffd5bb8e2504c5b123ea019ddd7f4c101213e0c8abc042c010130ea3b030ba724d9de2d604"
+  "signature": "627b2fc043bb5fe4d48d9326a7562c0352984cd48584791cf4a36f8eddd9eabf9f2514738b094dc2188b90e10e2a134be47ad8c8d64af334726d147db29b6b0b",
+  "signature_v2": "0dfa214f2ca572711c45d26074946f1ea9d988f5d1ad90832d8364df09de9996436449affb7b42b012a74eb124db9de217003def8a605eaf2b7fd435d6ac540f"
 }
