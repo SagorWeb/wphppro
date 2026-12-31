@@ -1,18 +1,18 @@
 {
   "version": "v1.0.0",
-  "build_number": 1033,
-  "released_at": "2026-12-31T20:35:37Z",
+  "build_number": 1034,
+  "released_at": "2026-12-31T22:42:43Z",
   "min_panel_version": "v1.0.0",
   "changelog": "https://github.com/SagorWeb/wphppro/releases/tag/v1.0.0",
   "mandatory": false,
   "download": {
     "linux_amd64": {
       "url": "https://raw.githubusercontent.com/SagorWeb/wphppro/main/build/wphpanel-linux-amd64.tar.gz",
-      "sha256": "440e825d1e15f80574204cd9c82270dfa6263db31f8101d6c303629611d8e52c"
+      "sha256": "9b878f871a9fdfad0f73bd92142abc6ffc07261eee26c1e243f45c00fdc3742a"
     },
     "installer_linux_amd64": {
       "url": "https://raw.githubusercontent.com/SagorWeb/wphppro/main/build/wphpanel-installer-linux-amd64.tar.gz",
-      "sha256": "bcfa45d4ff3753a769e6c05fffca00954c942dcedae5a9198930524c59b8dada"
+      "sha256": "e3259d5e8fd2f90fd5095af27670db3de7866c806fff3de4e1810a76547ee420"
     },
     "wphguard_linux_amd64": {
       "url": "https://raw.githubusercontent.com/SagorWeb/wphppro/main/build/wphguard-linux-amd64.tar.gz",
@@ -24,16 +24,16 @@
     },
     "node_linux_amd64": {
       "url": "https://raw.githubusercontent.com/SagorWeb/wphppro/main/build/wphpanel-node-linux-amd64.tar.gz",
-      "sha256": "c956b0cf41fb11c2b37dfd17883bc1b106157d6e5b021db58fa724327234f07f"
+      "sha256": "83efd3ab97972a77f73375874c09355735fba72e42f47395ad663365162d31bd"
     }
   },
   "sha256": {
-    "wphpanel-linux-amd64.tar.gz": "440e825d1e15f80574204cd9c82270dfa6263db31f8101d6c303629611d8e52c",
-    "wphpanel-installer-linux-amd64.tar.gz": "bcfa45d4ff3753a769e6c05fffca00954c942dcedae5a9198930524c59b8dada",
+    "wphpanel-linux-amd64.tar.gz": "9b878f871a9fdfad0f73bd92142abc6ffc07261eee26c1e243f45c00fdc3742a",
+    "wphpanel-installer-linux-amd64.tar.gz": "e3259d5e8fd2f90fd5095af27670db3de7866c806fff3de4e1810a76547ee420",
     "wphguard-linux-amd64.tar.gz": "7a6bf7804fa57b87d55c6580e9c8c00abe0a6e67f86157e5c4fb99fe33c34edc",
-    "wphpanel-node-linux-amd64.tar.gz": "c956b0cf41fb11c2b37dfd17883bc1b106157d6e5b021db58fa724327234f07f"
+    "wphpanel-node-linux-amd64.tar.gz": "83efd3ab97972a77f73375874c09355735fba72e42f47395ad663365162d31bd"
   },
-  "signature": "a91666e445793794e9401bb3f51e95c1ca109dd6b9b0a5b6f467fcdf682852b54b2c67ae31b4232e3437744dcab03d66d4b13a65f221ca29bf156bd60bc52e03",
-  "signature_v2": "0ed086fdbda62aa699851c947588d8bbdd64e7f78fbd6d41414b3ab34244e27947f6e3f77a15c2d63a70aff1942335a94ae26f1f41213ab119285b52d151950e",
-  "signature_v3": "e027f51b14c265ba00727376143401c5a19a6d98e30d9932e995def3b83563051024dcb8ef3a4f62ab9c1baee28d00c3702237ba34286cf5a67f35513426b60b"
+  "signature": "decd694d260abb02eae9c0439ed936c962fa04bfabb701c9b9fb4ad45668bb69db3c6cea05c6bac018d0e920319aa5229a1344e543dd5939b94f545a3dbce109",
+  "signature_v2": "deba5fbccfbc581899755fb8bd200c70cd3f2cfa531917e95166a60756ff86b7abc6544df56d7bc2b6dbcc14f71abdabc6981d43f6568f8c3a63e44d963d6f01",
+  "signature_v3": "0d374dde164e3a98d241f6842c597023ca481b9edb94d4acf9a187bdfe2e03e72e2f2ea961b5efd91e3560d343d5b6bfb7047747f79d7febe3f91948c1ba6b08"
 }
